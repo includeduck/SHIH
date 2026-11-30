@@ -14,9 +14,15 @@ Everything except Task 2 is done and merged into `main`:
 |---|---|---|
 | Section 2 · Data Preparation | ✅ merged | `src/prep.py`, `notebooks/01_data_prep.ipynb` |
 | Task 1 · Classification | ✅ merged | `notebooks/02_task1_classification.ipynb` |
-| **Task 2 · Clustering** | ⏳ **yours** | `notebooks/03_task2_clustering.ipynb` (to create) |
+| **Task 2 · Clustering** | ✅ **implemented and run locally** | `notebooks/03_task2_clustering.ipynb`, `figures/G05_*.png`–`figures/G11_*.png` |
 | Task 3 · Neural Network + final ranking | ✅ merged | `notebooks/04_task3_neural_net.ipynb` |
 | Final notebook + report | ✅ built with a Task 2 placeholder | `superhero_project.ipynb`, `report/superhero_report.pdf` |
+
+### Rayyan's implementation update · Mon 30 Nov 2026
+
+The Task 2 notebook and all seven required figure files are now present in the local worktree. The notebook ran top-to-bottom from a fresh kernel with saved outputs. Results: selected **k = 2** by silhouette (**0.307**); K-Means wins all three separation metrics; K-Means vs Agglomerative ARI is **0.483** (moderate agreement); neither algorithm has a cluster with a majority Bad alignment (largest Bad shares: **34.5 %** and **37.7 %**). The notebook contains T6–T8 and Q5–Q8 with the measured values.
+
+The execution environment available for this local run was Python 3.14, scikit-learn 1.9.1, and SciPy 1.18.1; the project setup above specifies Python 3.11/3.12 and scikit-learn <1.8. Re-run with the team's supported environment during final integration to confirm the saved outputs against that pinned stack. The assembled notebook and report still need Wasay's rebuild after this contribution is merged.
 
 Once your notebook is on `main`, Wasay runs one script (`tools/build_final.py`) and your cells replace the placeholder in the final notebook and the report. **You don't touch anything except your own notebook and its figures.**
 
